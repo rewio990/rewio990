@@ -9,7 +9,7 @@
 ![Swift](https://img.shields.io/badge/Swift-SwiftUI-orange?logo=swift&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-Kotlin-green?logo=android&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/CI-GitHub%20Actions-blue?logo=githubactions&logoColor=white)
-![China](https://img.shields.io/badge/🇨🇳-Henan%2C%20China-red)
+![China](https://img.shields.io/badge/🇨🇳-China-red)
 
 </div>
 
@@ -17,8 +17,6 @@
 
 ## 🧑‍💻 关于我 / About Me
 
-- 🎓 河南工业贸易职业学院 · 现代信息技术学院 · 计算机应用技术
-  Henan Vocational College of Industry and Trade · School of Modern Information Technology · Computer Application Technology
 - 📱 专注 iOS 未签 IPA 云端构建：GitHub Actions macOS Runner 编译、验包后交付
   Focused on cloud-built unsigned iOS IPAs: compiled on GitHub Actions macOS runners, verified before delivery
 - 🏫 做校园实用工具：一码收藏、工贸助手、流媒体与定位类应用
